@@ -1,0 +1,59 @@
+/* A status sticker: lit lamp, status, detail. */
+.flag {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.1rem 0.6rem;
+  padding: 0.4rem 0.95rem;
+  border: var(--border);
+  border-radius: var(--radius-pill);
+  background: var(--green-soft);
+  box-shadow: var(--shadow-sm);
+  font-size: var(--text-sm);
+  line-height: 1.45;
+}
+
+:global([data-motto="vibe"]) .flag {
+  transform: rotate(-1.5deg);
+}
+
+.lamp {
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 50%;
+  background: var(--green);
+  animation: blink 1.6s ease-in-out infinite;
+}
+
+@keyframes blink {
+  50% {
+    box-shadow: 0 0 0 5px color-mix(in srgb, var(--green) 35%, transparent);
+  }
+}
+
+.status {
+  font-weight: 800;
+  color: var(--green-ink);
+}
+
+.detail {
+  font-weight: 500;
+  color: var(--ink-2);
+}
+
+.detail::before {
+  content: "·";
+  margin-right: 0.6rem;
+  font-weight: 900;
+}
+
+@media (max-width: 30rem) {
+  .detail {
+    flex-basis: 100%;
+    padding-left: 1.25rem;
+  }
+
+  .detail::before {
+    display: none;
+  }
+}

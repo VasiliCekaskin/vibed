@@ -1,0 +1,27 @@
+.list {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.link {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: var(--border);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--shadow-sm);
+  transition: transform 160ms var(--bounce), background-color 200ms var(--ease);
+}
+
+.link:hover {
+  background: var(--button);
+  color: var(--accent-ink);
+}
+
+:global([data-motto="vibe"]) .link:hover {
+  transform: rotate(-12deg) scale(1.1);
+}

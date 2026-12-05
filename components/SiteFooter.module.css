@@ -1,0 +1,60 @@
+.footer {
+  border-top: var(--border);
+  background: var(--chrome-bg, transparent);
+  font-size: var(--text-sm);
+  color: var(--ink-3);
+}
+
+/* Vibecoded: a solid dark slab. */
+:global([data-motto="vibe"]) .footer {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+.inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 1.5rem;
+  padding-block: 1.75rem;
+}
+
+.copy {
+  display: grid;
+  gap: 0.2rem;
+}
+
+.colophon {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.95rem;
+  opacity: 0.85;
+}
+
+.legal {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.legal a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.5rem;
+  text-decoration-color: var(--line-strong);
+}
+
+.legal a:hover {
+  color: var(--ink);
+}
+
+:global([data-motto="vibe"]) .legal a {
+  font-weight: 700;
+  text-decoration-color: var(--pop-1);
+}
+
+:global([data-motto="vibe"]) .legal a:hover {
+  color: var(--pop-2);
+}
